@@ -14,13 +14,13 @@ Having established wifi and MQTT broker connection, it is possible to let the wh
 
 Each branch is created remotely via the issue that is being implemented. Upon merging, another team member than the one responsible for the issue/branch reviews the merge request. Each team member only works on one issue at a time to avoid opening multiple issues/branches simultaneously, and makes atomic commits along the way.
 
-**![](https://lh7-us.googleusercontent.com/i8htCh5td5EJQqI9K2T-SDxtWlIVZgwTHaOEn-qZZ2jr9r6jV_TdH5zcZTH4o_J4x9mkwXFUoINvoPYUpoMoe4HmoMLl_B8RN7B3x7rQ-F4aAhHTo6WR2zv2Y9mdzXIVurvIFld5GAf_xWY7mbLbJXQ){width="624" height="448"}**
+**![](https://lh7-us.googleusercontent.com/i8htCh5td5EJQqI9K2T-SDxtWlIVZgwTHaOEn-qZZ2jr9r6jV_TdH5zcZTH4o_J4x9mkwXFUoINvoPYUpoMoe4HmoMLl_B8RN7B3x7rQ-F4aAhHTo6WR2zv2Y9mdzXIVurvIFld5GAf_xWY7mbLbJXQ)**
 
 #### **Traceability**
 
 Branches and commit messages start with the issue number to make for better traceability. Additionally, related issues are linked.
 
-![](https://lh7-us.googleusercontent.com/pmuZ1lksDZPyNn-81KzP3JoUCxlU0hpxM9XWeyij3mZcwNbIAJ7hiIly7Bsa9vo0NBd8As-oCYgyk_a3YTU2Zz3vQ6H6s5eInC4i8lGR2QPOpv1ofpsxj-OUGDw8VkYDx_rhqsRsKf3zGXU01a8bFKE){width="565" height="76"}
+![](https://lh7-us.googleusercontent.com/pmuZ1lksDZPyNn-81KzP3JoUCxlU0hpxM9XWeyij3mZcwNbIAJ7hiIly7Bsa9vo0NBd8As-oCYgyk_a3YTU2Zz3vQ6H6s5eInC4i8lGR2QPOpv1ofpsxj-OUGDw8VkYDx_rhqsRsKf3zGXU01a8bFKE)
 
 ### ![](https://lh7-us.googleusercontent.com/ss6iyG7gN642uq6HZuvu4xQ19zndWpdphPQvEJ55jkq801YNJdgGQXkqCzmSMXfexeQAMoMezuwA3VBg2N3oQxjanrDIHHy1RCP1hgpAN0oZ26ULJVylnskyv46Va86KLDt7CL7DjeiM6Si7Iao1dTw)**Vertical slicing**
 
