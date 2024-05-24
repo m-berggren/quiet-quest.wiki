@@ -26,7 +26,7 @@ Branches and commit messages start with the issue number to make for better trac
 
 We applied vertical slicing on both a personal and project level. Each issue is intentionally created to be as vertical as possible.
 
-Example of where the concept was used: [Issue #2 - Distance measurement]()
+Example of where the concept was used: **Issue #2 - Distance measurement**
 
 #### **Connectivity**
 
