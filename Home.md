@@ -4,7 +4,7 @@ Constantly checking one’s phone is a common habit nowadays, leading to frequen
 
 ## Video Summary
 
-![Video Summary](uploads/83ba42afe12fda72494ed819e77cedf6/video_still.png){width="388" height="219"}
+![Video Summary](https://raw.githubusercontent.com/m-berggren/quiet-quest/main/docs/quiet_quest_summary.png)
 
 The video showcases the the project's motivation and features, and demonstrates how to use the desktop application.
 
@@ -89,11 +89,11 @@ There are several built-in sensors in the Wio Terminal. The Quiet Quest system m
 
 ## System Design
 
-System The Quiet Quest system is divided in two main subsystems: Wio Terminal together with Grove sensors, and a desktop application. These subsystems are connected via an MQTT broker, using HiveMQ. Communication between the subsystems and the MQTT broker is implemented by using the Publish-Subscribe architectural pattern. ![system_architecture](https://git.chalmers.se/courses/dit113/2024/group-12/quiet-quest/-/raw/main/docs/system_architecture_quietquest_2.0.png)
+System The Quiet Quest system is divided in two main subsystems: Wio Terminal together with Grove sensors, and a desktop application. These subsystems are connected via an MQTT broker, using HiveMQ. Communication between the subsystems and the MQTT broker is implemented by using the Publish-Subscribe architectural pattern. ![system_architecture](https://raw.githubusercontent.com/m-berggren/quiet-quest/30e77bf3754173b6e7e698d4bde1a5aa9c2c167e/docs/system_architecture_quietquest_2.0.png)
 
 To be able to store user and quest data, we created a local PostgreSQL database. We planned the entities, attributes and relationships as shown in this EER model:
 
-![db_diagram.png](uploads/15d246ee2e403fd6c64aa54280b9cfd5/db_diagram.png)
+![db_diagram.png](https://github.com/m-berggren/quiet-quest/blob/9ed7a26e0b563f148c454a2d6df03fe3d8c45b57/docs/db_diagram.png)
 
 ## Technical Stack and Tools
 
@@ -109,11 +109,11 @@ To be able to store user and quest data, we created a local PostgreSQL database.
 
 The Quiet Quest project was done in two sprints, each with its own set of functional requirements. These requirements are broken down into issues, labeled "User story". These are different from non-requirement related issues which are labeled "Developer" or "Bug fixing". Due to time constraints, some issues were labeled "Out of Scope" when the decision was made not to include them in the final product.
 
-[Read more...](https://git.chalmers.se/courses/dit113/2024/group-12/quiet-quest/-/wikis/Documentation)
+[Read more...](https://github.com/m-berggren/quiet-quest/wiki#sprint-1)
 
 ## Functional Requirements
 
-### [Sprint 1](https://git.chalmers.se/courses/dit113/2024/group-12/quiet-quest/-/wikis/Documentation#sprint-1)
+### [Sprint 1](https://github.com/m-berggren/quiet-quest/wiki#sprint-1)
 
 FR1: The system shall signal to the user when motion and light is detected within a certain distance of the device.
 
@@ -121,7 +121,7 @@ FR2: The device shall be able to display text.
 
 FR3: The application shall allow users to create, edit, complete and delete tasks.
 
-### [Sprint 2](https://git.chalmers.se/courses/dit113/2024/group-12/quiet-quest/-/wikis/Documentation#sprint-2)
+### [Sprint 2](https://github.com/m-berggren/quiet-quest/wiki/Sprint-2)
 
 FR4: The system shall provide different types of visual signals when it is approached ~~and upon task completion~~. _(Part of requirement out of scope)_
 
@@ -143,4 +143,4 @@ FR12: The system shall display information about an ongoing quest.
 
 # TEAM WORK
 
-To support collaboration on developing the Quiet Quest system, some guidelines were established to help the team work in a consistent manner. [Read more...](https://git.chalmers.se/courses/dit113/2024/group-12/quiet-quest/-/wikis/Team-Work)
+To support collaboration on developing the Quiet Quest system, some guidelines were established to help the team work in a consistent manner. [Read more...](https://github.com/m-berggren/quiet-quest/wiki/Team-Agreement)
