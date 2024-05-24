@@ -12,23 +12,23 @@ For the **second milestone** of sprint 2, the goal is to perform user testing an
 
 The requirements and issues below make up milestones [1.5](https://git.chalmers.se/courses/dit113/2024/group-12/mini-project/-/milestones/2#tab-issues) and [2.0](https://git.chalmers.se/courses/dit113/2024/group-12/mini-project/-/milestones/3).
 
-FR4: The system shall provide different types of visual signals when it is approached ~~and upon task completion.~~ https://git.chalmers.se/courses/dit113/2024/group-12/quiet-quest/-/issues/16+ #9+ #43+
+FR4: The system shall provide different types of visual signals when it is approached ~~and upon task completion.~~ **Issue 16, 9, 43**
 
-FR5: The device shall be able to produce different sounds. https://git.chalmers.se/courses/dit113/2024/group-12/quiet-quest/-/issues/4+ https://git.chalmers.se/courses/dit113/2024/group-12/quiet-quest/-/issues/7+
+FR5: The device shall be able to produce different sounds. **Issue 4, 7**
 
-FR6: The system shall give visual indication of time progression for Pomodoro-style quests. https://git.chalmers.se/courses/dit113/2024/group-12/quiet-quest/-/issues/11+ #55+
+FR6: The system shall give visual indication of time progression for Pomodoro-style quests. **Issue 11, 55**
 
-FR7: The application shall record statistics about usage and task completion for users to access. https://git.chalmers.se/courses/dit113/2024/group-12/quiet-quest/-/issues/23+ #51+ https://git.chalmers.se/courses/dit113/2024/group-12/quiet-quest/-/issues/52+
+FR7: The application shall record statistics about usage and task completion for users to access. **Issue 51, 52**
 
-FR8: The application shall allow the creation of user accounts. https://git.chalmers.se/courses/dit113/2024/group-12/quiet-quest/-/issues/48+
+FR8: The application shall allow the creation of user accounts. **Issue 48**
 
-FR9: The application shall allow users to log in and out of their account. https://git.chalmers.se/courses/dit113/2024/group-12/quiet-quest/-/issues/46+ https://git.chalmers.se/courses/dit113/2024/group-12/quiet-quest/-/issues/47+
+FR9: The application shall allow users to log in and out of their account. **Issue 46, 47**
 
-FR10: The application shall be able to play background music. https://git.chalmers.se/courses/dit113/2024/group-12/quiet-quest/-/issues/41+
+FR10: The application shall be able to play background music. **Issue 41**
 
-~~FR11: The system shall allow users to customize sensor and application preferences. https://git.chalmers.se/courses/dit113/2024/group-12/quiet-quest/-/issues/53+~~
+~~FR11: The system shall allow users to customize sensor and application preferences. **Issue 53**
 
-FR12: The system shall display information about an ongoing quest. #59+
+FR12: The system shall display information about an ongoing quest. **Issue 59**
 
 ### Timeline
 
@@ -69,7 +69,7 @@ We have implemented a CI Pipeline for the Java/JavaFX part of the system.
 
 ![Screenshot 2024-05-14 at 16.10.41.png](/uploads/2703be50590363e4ca2bd5174ff27236/Screenshot_2024-05-14_at_16.10.41.png)_View of some merges that have passed or failed going through the pipeline_
 
-[Version 1.5 release](https://git.chalmers.se/courses/dit113/2024/group-12/quiet-quest/-/releases/1.5)
+[Version 1.5 release](https://github.com/m-berggren/quiet-quest/releases/tag/1.5)
 
 ## Version 2.0 Outcome
 
@@ -90,17 +90,17 @@ To avoid a similar situation in future projects, there are two main adjustments 
 
 A lot of editing and adding to the Wiki and README have been done for this release. We have been focused on deciding what topics to include, how much to write on them, and how to structure the contents to make the documentation clear, concise and easy to follow.
 
-[Version 2.0 release](https://git.chalmers.se/courses/dit113/2024/group-12/quiet-quest/-/releases/2.0)
+[Version 2.0 release](https://github.com/m-berggren/quiet-quest/releases/tag/2.0)
 
 # Known Issues
 
 ### Issues Out of Scope
 
-#16[ Task completion confirmation](https://git.chalmers.se/courses/dit113/2024/group-12/quiet-quest/-/issues/16 "Task completion confirmation"): This issue would have displayed emojis and text messages on the WIO terminal's LCD screen upon task and quest completion, and upon object detection within certain ranges. Although all of the acceptance criteria were met, the [branch](https://git.chalmers.se/courses/dit113/2024/group-12/quiet-quest/-/tree/16-task-completion-confirmation?ref_type=heads) corresponding with the issue was far behind the main branch and many bugs were introduced in the process of getting it up to date. A lot of work went into both the feature itself and debugging to get the branch ready to be merged into the main branch. Due to time constraints, it was not possible to fix all the bugs, and we decided not to include the feature in the final product. Since so much effort went into this, we decided to keep the branch alive but unmerged.
+**#16 Task completion confirmation**: This issue would have displayed emojis and text messages on the WIO terminal's LCD screen upon task and quest completion, and upon object detection within certain ranges. Although all of the acceptance criteria were met, the branch **#16** corresponding with the issue was far behind the main branch and many bugs were introduced in the process of getting it up to date. A lot of work went into both the feature itself and debugging to get the branch ready to be merged into the main branch. Due to time constraints, it was not possible to fix all the bugs, and we decided not to include the feature in the final product. Since so much effort went into this, we decided to keep the branch alive but unmerged.
 
-#43[ Visual signaling based on quest completion status](https://git.chalmers.se/courses/dit113/2024/group-12/quiet-quest/-/issues/43 "Visual signaling based on quest completion status"): This issue would have given the user a visual indication that the system was inactive between quests or during "break" time in a Pomodoro session. Due to time constraints, we decided not to implement this feature.
+**#43 Visual signaling based on quest completion status**: This issue would have given the user a visual indication that the system was inactive between quests or during "break" time in a Pomodoro session. Due to time constraints, we decided not to implement this feature.
 
-#53[ Enhance user customization for sensors and preferences](https://git.chalmers.se/courses/dit113/2024/group-12/quiet-quest/-/issues/53 "Enhance user customization for sensors and preferences"): This issue would have implemented the option for the user to customize system settings. For example there were plans to make it possible to adjust sensor sensitivity and distance ranges for object detection. Due to time constraints, we decided not to implement this feature.
+**#53 Enhance user customization for sensors and preferences**: This issue would have implemented the option for the user to customize system settings. For example there were plans to make it possible to adjust sensor sensitivity and distance ranges for object detection. Due to time constraints, we decided not to implement this feature.
 
 ### Motion Sensor
 
