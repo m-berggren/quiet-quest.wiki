@@ -67,6 +67,6 @@ We have set up the GitLab Wiki pages and began setting up the README file. Each 
 
 Example of where the concept was used: **Wiki → Sprint 1 → List of Functional Requirements**
 
-![](https://lh7-us.googleusercontent.com/zoJMyXcm1_2hoLM04RtjFr9rBldVU06-HN_nuQ8eHuKcoO0zr37b6dD3HJNm98BtrDhtqSHNGC8pTEPinv9fTl2gYePvIJZ87PcNRQizvMgTwy8HzbF2A3mMQhomr2YOJglV3q4ZS4KYw9vYvRrColc){width="624" height="168"}
+![](https://lh7-us.googleusercontent.com/zoJMyXcm1_2hoLM04RtjFr9rBldVU06-HN_nuQ8eHuKcoO0zr37b6dD3HJNm98BtrDhtqSHNGC8pTEPinv9fTl2gYePvIJZ87PcNRQizvMgTwy8HzbF2A3mMQhomr2YOJglV3q4ZS4KYw9vYvRrColc)
 
 [Version 1.0 release](https://github.com/m-berggren/quiet-quest/releases/tag/1.0)
