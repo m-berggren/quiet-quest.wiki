@@ -109,11 +109,9 @@ To be able to store user and quest data, we created a local PostgreSQL database.
 
 The Quiet Quest project was done in two sprints, each with its own set of functional requirements. These requirements are broken down into issues, labeled "User story". These are different from non-requirement related issues which are labeled "Developer" or "Bug fixing". Due to time constraints, some issues were labeled "Out of Scope" when the decision was made not to include them in the final product.
 
-[Read more...](https://github.com/m-berggren/quiet-quest/wiki#sprint-1)
-
 ## Functional Requirements
 
-### [Sprint 1](https://github.com/m-berggren/quiet-quest/wiki#sprint-1)
+### [Sprint 1](https://github.com/m-berggren/quiet-quest/wiki/Sprint-1)
 
 FR1: The system shall signal to the user when motion and light is detected within a certain distance of the device.
 
