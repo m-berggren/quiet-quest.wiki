@@ -12,11 +12,11 @@ By the end of sprint 1, the aim is to have set up sufficient sensor connections 
 
 The requirements and issues below make up [Milestone 1.0](https://git.chalmers.se/courses/dit113/2024/group-12/mini-project/-/milestones/1).
 
-**FR1:** The system shall signal to the user when motion and light is detected within a certain distance of the device. https://git.chalmers.se/courses/dit113/2024/group-12/quiet-quest/-/issues/1+ https://git.chalmers.se/courses/dit113/2024/group-12/quiet-quest/-/issues/2+ https://git.chalmers.se/courses/dit113/2024/group-12/quiet-quest/-/issues/3+
+**FR1:** The system shall signal to the user when motion and light is detected within a certain distance of the device. **Issue 1, 2, 3**
 
-**FR2:** The device shall be able to display text. https://git.chalmers.se/courses/dit113/2024/group-12/quiet-quest/-/issues/20+
+**FR2:** The device shall be able to display text. **Issue 20**
 
-**FR3:** The application shall allow users to create, edit, complete and delete tasks. https://git.chalmers.se/courses/dit113/2024/group-12/quiet-quest/-/issues/12+ https://git.chalmers.se/courses/dit113/2024/group-12/quiet-quest/-/issues/13+ https://git.chalmers.se/courses/dit113/2024/group-12/quiet-quest/-/issues/14+
+**FR3:** The application shall allow users to create, edit, complete and delete tasks. **Issue 12, 13, 14 **
 
 ### Timeline
 
@@ -53,7 +53,7 @@ Branches and commit messages start with the issue number to make for better trac
 
 We applied vertical slicing on both a personal and project level. Each issue is intentionally created to be as vertical as possible.
 
-Example of where the concept was used: [Issue #2 - Distance measurement](https://git.chalmers.se/courses/dit113/2024/group-12/quiet-quest/-/issues/2 "Distance measurement")
+Example of where the concept was used: **Issue #2 - Distance measurement**
 
 #### **Connectivity**
 
