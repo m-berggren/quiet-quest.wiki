@@ -10,7 +10,7 @@ By the end of sprint 1, the aim is to have set up sufficient sensor connections 
 
 ### Functional Requirements
 
-The requirements and issues below make up [Milestone 1.0](https://git.chalmers.se/courses/dit113/2024/group-12/mini-project/-/milestones/1).
+The requirements and issues below make up [Milestone 1.0](https://github.com/m-berggren/quiet-quest/releases/tag/1.0).
 
 **FR1:** The system shall signal to the user when motion and light is detected within a certain distance of the device. **Issue 1, 2, 3**
 
