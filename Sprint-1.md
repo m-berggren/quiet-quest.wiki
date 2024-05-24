@@ -1,5 +1,3 @@
-# SPRINT 1
-
 ## Overview
 
 ### Objective
