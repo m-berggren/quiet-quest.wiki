@@ -16,7 +16,7 @@ The requirements and issues below make up [Milestone 1.0](https://git.chalmers.s
 
 **FR2:** The device shall be able to display text. **Issue 20**
 
-**FR3:** The application shall allow users to create, edit, complete and delete tasks. **Issue 12, 13, 14 **
+**FR3:** The application shall allow users to create, edit, complete and delete tasks. **Issue 12, 13, 14**
 
 ### Timeline
 
