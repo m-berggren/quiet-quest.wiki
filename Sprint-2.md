@@ -10,7 +10,7 @@ For the **second milestone** of sprint 2, the goal is to perform user testing an
 
 ### Functional Requirements
 
-The requirements and issues below make up milestones [1.5](https://git.chalmers.se/courses/dit113/2024/group-12/mini-project/-/milestones/2#tab-issues) and [2.0](https://git.chalmers.se/courses/dit113/2024/group-12/mini-project/-/milestones/3).
+The requirements and issues below make up milestones **1.5 & 2.0**
 
 FR4: The system shall provide different types of visual signals when it is approached ~~and upon task completion.~~ **Issue 16, 9, 43**
 
