@@ -49,7 +49,8 @@ Branches and commit messages start with the issue number to make for better trac
 
 ![](https://lh7-us.googleusercontent.com/pmuZ1lksDZPyNn-81KzP3JoUCxlU0hpxM9XWeyij3mZcwNbIAJ7hiIly7Bsa9vo0NBd8As-oCYgyk_a3YTU2Zz3vQ6H6s5eInC4i8lGR2QPOpv1ofpsxj-OUGDw8VkYDx_rhqsRsKf3zGXU01a8bFKE){width="565" height="76"}
 
-### ![](https://lh7-us.googleusercontent.com/ss6iyG7gN642uq6HZuvu4xQ19zndWpdphPQvEJ55jkq801YNJdgGQXkqCzmSMXfexeQAMoMezuwA3VBg2N3oQxjanrDIHHy1RCP1hgpAN0oZ26ULJVylnskyv46Va86KLDt7CL7DjeiM6Si7Iao1dTw){width="624" height="91"}**Vertical slicing**
+### ![](https://lh7-us.googleusercontent.com/ss6iyG7gN642uq6HZuvu4xQ19zndWpdphPQvEJ55jkq801YNJdgGQXkqCzmSMXfexeQAMoMezuwA3VBg2N3oQxjanrDIHHy1RCP1hgpAN0oZ26ULJVylnskyv46Va86KLDt7CL7DjeiM6Si7Iao1dTw)
+**Vertical slicing**
 
 We applied vertical slicing on both a personal and project level. Each issue is intentionally created to be as vertical as possible.
 
