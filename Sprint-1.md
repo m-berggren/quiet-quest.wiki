@@ -41,7 +41,7 @@ Having established wifi and MQTT broker connection, it is possible to let the wh
 
 Each branch is created remotely via the issue that is being implemented. Upon merging, another team member than the one responsible for the issue/branch reviews the merge request. Each team member only works on one issue at a time to avoid opening multiple issues/branches simultaneously, and makes atomic commits along the way.
 
-**![](https://lh7-us.googleusercontent.com/i8htCh5td5EJQqI9K2T-SDxtWlIVZgwTHaOEn-qZZ2jr9r6jV_TdH5zcZTH4o_J4x9mkwXFUoINvoPYUpoMoe4HmoMLl_B8RN7B3x7rQ-F4aAhHTo6WR2zv2Y9mdzXIVurvIFld5GAf_xWY7mbLbJXQ){width="624" height="448"}**
+**![](https://lh7-us.googleusercontent.com/i8htCh5td5EJQqI9K2T-SDxtWlIVZgwTHaOEn-qZZ2jr9r6jV_TdH5zcZTH4o_J4x9mkwXFUoINvoPYUpoMoe4HmoMLl_B8RN7B3x7rQ-F4aAhHTo6WR2zv2Y9mdzXIVurvIFld5GAf_xWY7mbLbJXQ)**
 
 #### **Traceability**
 
